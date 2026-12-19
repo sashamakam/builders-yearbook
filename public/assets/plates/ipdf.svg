@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-labelledby="plate-title plate-desc">
+<title id="plate-title">iPDF — editorial artwork</title>
+<desc id="plate-desc">An enhanced catalogue plate using the yearbook’s original paper illustration. Decorative artwork, not a screenshot of the project.</desc>
+<defs>
+ <linearGradient id="plate-foil" x1="0" y1=".2" x2="1" y2=".8"><stop stop-color="#69522d"/><stop offset=".3" stop-color="#967941"/><stop offset=".52" stop-color="#735d36"/><stop offset=".75" stop-color="#967941"/><stop offset="1" stop-color="#69522d"/></linearGradient>
+ <radialGradient id="plate-light" cx=".72" cy=".17" r=".85"><stop stop-color="#fffcf1" stop-opacity=".6"/><stop offset="1" stop-color="#e9e0cd" stop-opacity="0"/></radialGradient>
+ <linearGradient id="plate-edge" x2="1" y2="0"><stop stop-color="#6b5b3f" stop-opacity="0"/><stop offset=".5" stop-color="#6b5b3f" stop-opacity=".6"/><stop offset="1" stop-color="#6b5b3f" stop-opacity="0"/></linearGradient>
+ <pattern id="plate-grain" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 1h1m2 2h1M1 5h1" stroke="#50412a" stroke-opacity=".035" stroke-width=".5"/></pattern>
+ <filter id="plate-relief" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="1.2" stdDeviation=".5" flood-color="#ffffff" flood-opacity=".65"/></filter>
+</defs>
+<path d="M0 0h960v600H0z" fill="#e9e0cd"/>
+<path d="M0 0h960v600H0z" fill="url(#plate-light)"/>
+<path d="M0 0h960v600H0z" fill="url(#plate-grain)"/>
+<path d="M160 112H112v365h48M800 112h48v365h-48" fill="none" stroke="#6b5b3f" stroke-opacity=".24"/><path d="M112 112h736" stroke="#6b5b3f" stroke-opacity=".12"/>
+<g transform="translate(176.8 100) scale(2.12)" fill="none" stroke="url(#plate-foil)" stroke-width=".8" color="#665432" filter="url(#plate-relief)"><g transform="rotate(-8 160 100)"><rect x="87" y="15" width="135" height="172" fill="#eee3cb" stroke="#89734a"/><path d="M108 43h77M108 51h58M108 78h91M108 86h91M108 94h63M108 129h91M108 137h91M108 145h74" stroke="#9c895e"/><g font-family="Georgia,serif" fill="url(#plate-foil)" stroke="none"><text x="108" y="115" fill="#574a32" font-size="19" font-style="italic">a little more than a PDF.</text></g></g><g fill="#c2a06b"><circle cx="234" cy="115" r="31"/></g><path d="M213 115h5l5-14 7 27 7-35 7 36 6-14h7"/></g>
+<path d="M48 54h864M48 542h864" fill="none" stroke="url(#plate-edge)" stroke-width=".8"/>
+<g fill="#332e24" font-family="Georgia, Times New Roman, serif">
+ <text x="49" y="36" font-size="17" letter-spacing=".4">iPDF</text>
+ <text x="911" y="36" font-size="17" text-anchor="end" font-style="italic">03</text>
+</g>
+<g fill="#6b5b3f" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2.2">
+ <text x="49" y="570">EDITORIAL ARTWORK</text>
+ <text x="911" y="570" text-anchor="end">MANIPAL · 2026</text>
+</g>
+</svg>

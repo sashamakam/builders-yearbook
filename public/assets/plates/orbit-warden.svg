@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-labelledby="plate-title plate-desc">
+<title id="plate-title">Orbit Warden — editorial artwork</title>
+<desc id="plate-desc">An enhanced catalogue plate using the yearbook’s original orbit illustration. Decorative artwork, not a screenshot of the project.</desc>
+<defs>
+ <linearGradient id="plate-foil" x1="0" y1=".2" x2="1" y2=".8"><stop stop-color="#8b682f"/><stop offset=".3" stop-color="#f2df9f"/><stop offset=".52" stop-color="#b79049"/><stop offset=".75" stop-color="#f2df9f"/><stop offset="1" stop-color="#8b682f"/></linearGradient>
+ <radialGradient id="plate-light" cx=".72" cy=".17" r=".85"><stop stop-color="#8b743f" stop-opacity=".13"/><stop offset="1" stop-color="#10100e" stop-opacity="0"/></radialGradient>
+ <linearGradient id="plate-edge" x2="1" y2="0"><stop stop-color="#b2955f" stop-opacity="0"/><stop offset=".5" stop-color="#b2955f" stop-opacity=".6"/><stop offset="1" stop-color="#b2955f" stop-opacity="0"/></linearGradient>
+ <pattern id="plate-grain" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 1h1m2 2h1M1 5h1" stroke="#f3e4ba" stroke-opacity=".035" stroke-width=".5"/></pattern>
+ <filter id="plate-relief" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="1.2" stdDeviation=".5" flood-color="#000000" flood-opacity=".9"/></filter>
+</defs>
+<path d="M0 0h960v600H0z" fill="#10100e"/>
+<path d="M0 0h960v600H0z" fill="url(#plate-light)"/>
+<path d="M0 0h960v600H0z" fill="url(#plate-grain)"/>
+<ellipse cx="480" cy="307" rx="260" ry="218" fill="none" stroke="#b2955f" stroke-opacity=".18"/><path d="M480 82v15m0 418v15M205 307h15m520 0h15" stroke="#d6bd7f" stroke-opacity=".4"/>
+<g transform="translate(140.8 100) scale(2.12)" fill="none" stroke="url(#plate-foil)" stroke-width=".8" color="#d6bd7f" filter="url(#plate-relief)"><g opacity=".22"><path d="M0 40h320M0 80h320M0 120h320M0 160h320M40 0v200M80 0v200M120 0v200M160 0v200M200 0v200M240 0v200M280 0v200"/></g><g transform="translate(160 100)"><ellipse rx="98" ry="35" transform="rotate(-32)"/><ellipse rx="98" ry="35" transform="rotate(32)"/><circle r="58"/><circle r="17"/><path d="m0-35 8 27 27 8-27 8-8 27-8-27-27-8 27-8Z" fill="url(#plate-foil)" opacity=".8"/></g><circle cx="242" cy="48" r="6" fill="url(#plate-foil)"/><path d="m56 149 10-3-3 10m194-13 9 8m-4-12-1 15"/><g font-family="Georgia,serif" fill="url(#plate-foil)" stroke="none"><text x="21" y="35" font-size="8" letter-spacing="3">GESTURE / MOTION / PLAY</text><text x="277" y="179" font-size="9">01</text></g></g>
+<path d="M48 54h864M48 542h864" fill="none" stroke="url(#plate-edge)" stroke-width=".8"/>
+<g fill="#e8dbc0" font-family="Georgia, Times New Roman, serif">
+ <text x="49" y="36" font-size="17" letter-spacing=".4">Orbit Warden</text>
+ <text x="911" y="36" font-size="17" text-anchor="end" font-style="italic">01</text>
+</g>
+<g fill="#b2955f" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2.2">
+ <text x="49" y="570">EDITORIAL ARTWORK</text>
+ <text x="911" y="570" text-anchor="end">MANIPAL · 2026</text>
+</g>
+</svg>

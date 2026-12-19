@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>%%TITLE%%</title><meta name="description" content="%%DESC%%"><meta name="theme-color" content="#030409">
+<meta property="og:title" content="%%TITLE%%"><meta property="og:description" content="%%DESC%%"><meta property="og:type" content="website"><meta property="og:image" content="%%ART%%"><meta property="og:url" content="%%URL%%"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/mark.svg">
+<link rel="preload" href="/assets/folio-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/robot-hand-jacket.webp" as="image" fetchpriority="high">
+<link rel="preload" href="/assets/perched-moth.webp" as="image">
+<link rel="preload" href="/assets/scan-bloom.webp" as="image" fetchpriority="low">
+<link rel="preload" href="/assets/filament-medusa.webp" as="image" fetchpriority="low">
+<link rel="preload" href="/assets/prism-moth.webp" as="image" fetchpriority="low">
+<link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/cover.css">
+<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/paper.css"><link rel="stylesheet" href="/studio.css"><link rel="stylesheet" href="/memory.css"><link rel="stylesheet" href="/midnight.css"><link rel="stylesheet" href="/cover-life.css"><link rel="stylesheet" href="/cards.css">
+<script type="module" src="/app.js"></script></head>
+<body>
+<a href="#archive" class="skip">Skip to projects</a>
+<header class="mast"><div class="navline wrap">
+ <a class="identity" href="#yearbook"><img width="40" height="40" src="/mark.svg" alt=""><span>OpenAI Student Collective<small>MIT Manipal</small></span></a>
+ <nav id="nav" aria-label="Main"><a href="#book" aria-current="location">Yearbook</a><a href="#archive">Explore Projects</a><a href="#gatherings">Memories</a><a href="#about-us">Meet the Co-Leads</a></nav>
+ <div class="tools"><button class="btn contribute" data-studio><span data-i="plus"></span>Add Your Page</button><button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-i="menu"></button></div>
+</div></header>
+<main id="yearbook">
+<section class="hero book-shelf" aria-labelledby="headline" id="home">
+ <h1 class="sr" id="headline">The Builders’ Yearbook</h1>
+ <div class="composition">
+  <div class="book-arrival">
+   <div class="pool"></div>
+   <div class="book-stage">
+    <div class="book-contact"></div>
+    <button id="cover-button" class="cover-trigger" data-read aria-label="Open the yearbook">
+     <span id="cover-origin" class="volume-anchor" aria-hidden="true">
+      <span class="cover-model" id="hero-volume">
+       <span class="volume-back"></span><span class="volume-edge edge-fore"></span><span class="volume-edge edge-bottom"></span><span class="volume-edge edge-top"></span><span class="volume-edge bound-spine"></span>
+       <span class="front-board"><span class="jacket">
+        <span class="jacket-title"><i>The Builders’</i><b>Yearbook</b></span>
+
+        <span class="sheen"></span><span class="glaze"></span>
+       </span><span class="endpaper"></span></span>
+      </span>
+     </span>
+    </button>
+   </div>
+  </div>
+ </div>
+ <a href="#archive" class="down" aria-label="Scroll to projects" data-i="down"></a>
+</section>
+<section id="archive" class="wrap section" aria-labelledby="explore">
+ <div class="section-top"><h2 id="explore">Explore <em>Projects</em></h2><button class="btn quiet" data-random><span data-i="shuffle"></span>Surprise Me</button></div>
+ <div class="filters">
+  <label class="search"><span data-i="search"></span><input id="search" type="search" placeholder="Search projects or builders" aria-label="Search projects, builders, descriptions or technologies"></label>
+  <details id="chapters"><summary><span data-i="filter"></span><span id="filter-label">Chapters</span><span data-i="down"></span></summary><div id="checks"></div></details>
+  <label class="picker"><select id="sort" aria-label="Sort projects"><option value="book">Yearbook order</option><option value="recent">Recently added</option><option value="title">Alphabetical</option></select><span data-i="down"></span></label>
+  <div class="modes"><button data-view="grid" aria-label="Grid view" data-i="grid"></button><button data-view="list" aria-label="List view" data-i="list"></button></div>
+ </div>
+ <div class="results"><span role="status" id="found">Opening the archive…</span><button id="reset" class="link" hidden>Clear filters</button></div>
+ <div class="grid" id="projects"></div>
+</section>
+<section id="gatherings" class="section" aria-labelledby="memories">
+ <div class="wrap section-top"><div><h2 id="memories">Memories</h2><p>Workshops and studio sessions at MIT Manipal</p></div><div class="memory-meta"><span id="frames"></span><a class="link skip-memories" href="#about-us">Skip Memories</a></div></div>
+ <div id="gathering-panel"></div>
+</section>
+<section id="about-us" aria-labelledby="letter-heading" class="section">
+ <h2 id="letter-heading" tabindex="-1">Meet the <em>Co-Leads</em></h2>
+ <div class="portraits">
+  <figure class="titanium" data-number="01"><img src="/assets/chapters/4.svg" loading="lazy" width="960" height="1280" alt="Editor One"><figcaption>Editor One<small>Co-Lead</small></figcaption></figure>
+  <figure class="titanium" data-number="02"><img src="/assets/chapters/3.svg" loading="lazy" width="960" height="1280" alt="Editor Two"><figcaption>Editor Two<small>Co-Lead</small></figcaption></figure>
+ </div>
+ <div class="letter">
+ <div class="collective-letter">
+          <p>Our favourite part of leading the OpenAI Student Collective at MIT Manipal has been watching people find one another through the things they make. This year, our community grew to more than 300 people. Whether you brought an idea to share or came along to see what someone else was working on, you helped shape the Collective.</p>
+          <p>Thank you for the questions you asked, the work you shared while it was still taking shape, and the time you gave each other. We’re proud of the community you’ve built here. We hope these pages bring back a few familiar faces and conversations.</p>
+          <p class="collective-signature">The editors</p>
+        </div>
+ </div>
+</section>
+<footer class="wrap"><span>OpenAI Student Collective · MIT Manipal</span><a href="#yearbook">Back to the cover</a><span>2026 Edition</span></footer>
+</main>
+<dialog id="reader" aria-label="The Builders’ Yearbook">
+ <div class="reader-shell">
+  <header class="read-nav"><button id="close-reader" class="quiet btn"><span data-i="close"></span>Close Book</button><button class="quiet btn" id="toc"><span data-i="list"></span>Contents</button>
+   <label class="picker"><span class="jump-text">Jump to Project</span><select id="jump" aria-label="Jump to Project"></select><span data-i="down"></span></label>
+   <button class="quiet btn" data-random aria-label="Surprise Me"><span data-i="shuffle"></span><span class="word">Surprise Me</span></button>
+  </header>
+  <div class="desk"><div class="spread" id="spread" tabindex="-1"></div></div>
+  <div class="reader-bottom"><div class="reader-actions" id="actions"></div>
+   <div class="turns"><button id="prev" class="round-button" data-i="left" aria-label="Previous project"></button><span id="page" role="status"></span><button id="next" class="round-button" data-i="right" aria-label="Next project"></button></div>
+  </div>
+ </div>
+</dialog>
+<dialog id="notes-dialog" aria-labelledby="detail-title"></dialog>
+<dialog id="studio" aria-label="Yearbook Studio"></dialog>
+<dialog id="photo-viewer" aria-label="Memories"><div class="photo-toolbar"><span id="photo-count" aria-live="polite"></span><button id="close-photo" aria-label="Close photograph">Close ×</button></div><div class="photo-main"><button id="photo-prev" class="round-button" data-i="left" aria-label="Previous photograph"></button><img id="full-photo" alt=""><button id="photo-next" class="round-button" data-i="right" aria-label="Next photograph"></button></div></dialog>
+<div class="toast" role="status" hidden></div>
+</body></html>

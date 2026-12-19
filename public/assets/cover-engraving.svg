@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500" fill="none">
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="360" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#9c6925"/><stop offset=".19" stop-color="#f8dea0"/><stop offset=".38" stop-color="#bd8f3e"/><stop offset=".58" stop-color="#fff1ba"/><stop offset=".79" stop-color="#b8842f"/><stop offset="1" stop-color="#efd18b"/></linearGradient>
+ <g id="corner" stroke="url(#gold)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M30 99V41q0-11 11-11h58M37 82V46q0-9 9-9h36M46 73V46h27"/>
+  <path d="M32 92c6-36 38-51 57-54M42 77C25 55 53 38 58 49c5 11-15 20-17 9M56 57C43 35 71 31 73 44c2 11-14 16-18 9M61 45c-5-13 4-22 17-22-2 8-7 15-17 22M45 63c-14-4-23 4-22 18 11-3 17-9 22-18"/>
+  <path d="M44 81c5-19 24-23 30-14 8 13-13 25-17 12-2-5 4-10 8-6M74 54c19-9 34-2 30 8-4 12-23 6-18-3M51 90c10-8 25-8 33-1-11 7-25 9-33 1M92 48c-2-10 5-19 16-20-1 11-6 19-16 20M35 109c8-5 16-4 22 1-8 7-17 6-22-1"/>
+  <path d="m30 29 4-8 4 8-4 8-4-8ZM51 31l-4-8m-16 28-8-4M80 31l-4-7m-45 56-7-4"/>
+  <circle cx="101" cy="38" r="2"/><circle cx="38" cy="101" r="2"/>
+ </g>
+ <g id="flourish" stroke="url(#gold)" stroke-width="1.1" stroke-linecap="round">
+  <path d="M112 0h27c14 0 21-13 16-17-8-7-21 7-8 11M248 0h-27c-14 0-21-13-16-17 8-7 21 7 8 11M140 0c18 0 23 10 40 10s22-10 40-10"/>
+  <path d="m180-12 6 12-6 12-6-12 6-12ZM163-3l-7-8m41 8 7-8"/>
+  <circle cx="106" cy="0" r="1.5"/><circle cx="254" cy="0" r="1.5"/>
+ </g>
+</defs>
+<g stroke="url(#gold)">
+ <rect x="18" y="18" width="324" height="464" rx="4" stroke-width="1.8"/>
+ <rect x="23" y="23" width="314" height="454" rx="2" stroke-width=".65"/>
+ <rect x="14" y="14" width="332" height="472" rx="6" stroke-width=".5" opacity=".65"/>
+ <path d="M30 117v266M330 117v266" stroke-width=".6"/>
+ <path d="M25 125v250M335 125v250" stroke-width=".7" stroke-dasharray="1 5"/>
+ <path d="M117 31h126M117 469h126" stroke-width=".7" stroke-dasharray="1 5"/>
+ <path d="m30 236 6 14-6 14-6-14 6-14Zm300 0 6 14-6 14-6-14 6-14Z" stroke-width="1"/>
+</g>
+<use href="#corner"/><use href="#corner" transform="translate(360 0) scale(-1 1)"/><use href="#corner" transform="translate(0 500) scale(1 -1)"/><use href="#corner" transform="translate(360 500) scale(-1 -1)"/>
+<use href="#flourish" transform="translate(0 331)"/>
+<g stroke="url(#gold)" stroke-width=".8"><circle cx="180" cy="119" r="29"/><circle cx="180" cy="119" r="33" stroke-dasharray="1 4"/><path d="M145 119h-10m80 0h10M180 84V74m0 80v10"/></g>
+</svg>

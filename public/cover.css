@@ -1,0 +1,177 @@
+/* A casebound volume with separate boards and a recessed block of leaves. */
+.book-shelf .book-arrival {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #000;
+}
+.book-arrival .shelf-inner {
+  width: min(100% - 24px, 980px);
+  display: grid;
+  place-items: center;
+  margin: auto;
+  padding: 16px 0;
+}
+.book-shelf .book-stage {
+  position: relative;
+  isolation: isolate;
+  width: auto;
+  min-height: 0;
+  margin: 0;
+}
+.book-shelf .book-contact {
+  position: absolute;
+  inset: auto -13% -6%;
+  width: auto;
+  height: 14%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #01040ee0 0, #02051899 38%, transparent 72%);
+  filter: blur(7px);
+  transform: none;
+  pointer-events: none;
+}
+.cover-trigger {
+  position: relative;
+  display: block;
+  width: fit-content;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 3px 10px 10px 3px;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.cover-trigger:focus-visible { outline: none; }
+.cover-trigger:focus-visible .jacket::after {
+  border: 2px solid #a7f6ff;
+  box-shadow: 0 0 0 2px #172333, 0 0 10px #43dced99;
+}
+@media (forced-colors: active) {
+  .cover-trigger:focus-visible { outline: 2px solid Highlight; }
+}
+.cover-trigger::before {
+  content: "";
+  position: absolute;
+  inset: -5% -7%;
+}
+.book-shelf .volume-anchor {
+  pointer-events: none;
+  display: block;
+  position: relative;
+  width: min(74vw, 50svh, 432px);
+  aspect-ratio: 4 / 5;
+  perspective: 1250px;
+}
+/* Projected corners can extend beyond the stationary button. Its real faces
+   share the same native activation target at the most oblique pointer angles. */
+.cover-trigger :is(.jacket, .volume-edge, .volume-back) { pointer-events: auto; }
+.cover-model {
+  position: absolute;
+  display: block;
+  inset: 0;
+  transform-style: preserve-3d;
+  --book-depth: clamp(25px, min(8.5vw, 7.3svh), 59px);
+}
+#hero-volume {
+  transform: rotateX(var(--cover-pitch, 11deg)) rotateY(var(--cover-yaw, -20deg)) rotateZ(var(--cover-roll, -2deg));
+  transition: transform 260ms cubic-bezier(.2,.7,.25,1);
+}
+@media (prefers-reduced-motion: reduce) {
+  #hero-volume { transition: none; }
+}
+.front-board, .volume-back, .volume-edge, .jacket, .endpaper {
+  position: absolute;
+  display: block;
+}
+.front-board {
+  inset: 0;
+  transform-origin: 0 50%;
+  transform-style: preserve-3d;
+  transform: translateZ(1px);
+}
+.jacket, .endpaper {
+  inset: 0;
+  overflow: hidden;
+  border-radius: .6% 1.1% 1.1% .6%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.jacket {
+  --perch-x: 21.3%;
+  --perch-y: 47.45%;
+  container-type: inline-size;
+  color: #f2edff;
+  text-align: center;
+  background:
+    linear-gradient(0deg, #02031291, transparent 13%, transparent 84%, #12102721),
+    #070713 url("assets/robot-hand-jacket.webp") center / 100% 100% no-repeat;
+  box-shadow: inset 1px 0 0 #fffaff8c, inset -1px -1px 2px #c6c9ff70, inset 0 1px 0 #e2e2ffbd;
+}
+.jacket::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 5.7%;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(90deg, #ece6ff44, #34317b30 12%, #10133780 54%, #0306229c 67%, #8e87c34f 76%, transparent 95%);
+}
+.jacket::after {
+  content: "";
+  position: absolute;
+  inset: 2.4% 3.3% 2.4% 6.6%;
+  pointer-events: none;
+  border: 1px solid #d4beff8f;
+  box-shadow: inset 0 0 0 2px #0e154057;
+}
+.endpaper {
+  transform: rotateY(180deg) translateZ(1px);
+  background: #2b2d68;
+}
+.volume-back {
+  inset: 0;
+  transform: translateZ(calc(-1 * var(--book-depth) - 2px));
+  border-radius: .6% 1.1% 1.1% .6%;
+  background: linear-gradient(115deg,#262544,#111024 70%);
+  box-shadow: inset 0 0 0 1px #9691b9, 1px 2px 1px #393449;
+}
+.volume-edge { pointer-events: none; }
+.edge-fore {
+  top: .85%;
+  bottom: .85%;
+  left: calc(100% - 3px);
+  width: var(--book-depth);
+  transform-origin: left center;
+  transform: translateZ(-1px) rotateY(90deg);
+  background:
+    linear-gradient(180deg,#41415c55,transparent 9%,#e6e1ef19 54%,#4440554d),
+    repeating-linear-gradient(90deg,transparent 0 6px,#5a546247 6.5px 7.25px),
+    repeating-linear-gradient(90deg,#b5b6c6 0 1px,#888698 1px 1.8px,#c7c6d0 1.8px 3px);
+}
+.edge-bottom, .edge-top {
+  left: .8%;
+  right: .8%;
+  height: var(--book-depth);
+  transform-origin: center top;
+  transform: translateZ(-1px) rotateX(-90deg);
+  background:
+    linear-gradient(90deg,#353248aa,transparent 15%,#41405015 78%,#655d7655),
+    repeating-linear-gradient(0deg,#b2adba 0 1px,#706c7b 1px 1.85px,#a6a2b1 1.85px 2.8px);
+}
+.edge-bottom { top: calc(100% - 3px); }
+.edge-top { top: 3px; }
+.bound-spine {
+  top: 0;
+  bottom: 0;
+  left: 1px;
+  width: var(--book-depth);
+  transform-origin: left center;
+  transform: rotateY(90deg);
+  background: linear-gradient(90deg,#191329,#34314d 22%,#49405f 48%,#17132c 95%);
+  border-block: 2px solid #90829d;
+}
+body.lifting-book .book-contact { visibility: hidden; }
+@media (hover: hover) {
+  .cover-trigger:hover .jacket::after { border-color: #b5c7ff; }
+}

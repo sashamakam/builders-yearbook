@@ -1,0 +1,59 @@
+/* One pose per cell, cropped inside the transparent gutter of each atlas. */
+.cover-habitat { isolation: isolate; overflow: hidden; }
+.hero.away .habitat-figure { will-change: auto; }
+.habitat-figure {
+  position: absolute;
+  display: block;
+  top: 0;
+  left: 0;
+  background-size: 800% 600%;
+  clip-path: inset(1.1%);
+  background-repeat: no-repeat;
+  pointer-events: none;
+  user-select: none;
+  will-change: transform;
+}
+.habitat-figure[data-species="butterfly"] {
+  background-image: url("assets/prism-moth.webp");
+  aspect-ratio: 160 / 154;
+  transform-origin: 50% 82%;
+}
+.habitat-figure[data-species="flower"] {
+  background-image: url("assets/scan-bloom.webp");
+  aspect-ratio: 156 / 204;
+}
+.habitat-figure[data-species="jellyfish"] {
+  background-image: url("assets/filament-medusa.webp");
+  aspect-ratio: 1;
+}
+.habitat-figure:is(.habitat-arrival, .habitat-perch) {
+  background-image: url("assets/perched-moth.webp");
+  aspect-ratio: 192 / 185;
+  opacity: 1;
+  filter: hue-rotate(266deg) saturate(1.22) brightness(1.08) drop-shadow(0 0 1.5px #56cfff73);
+}
+.habitat-figure.habitat-arrival {
+  transform-origin: 0 0;
+  z-index: 2;
+}
+.habitat-contact, .habitat-contact i {
+  position: absolute;
+  display: block;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+.habitat-contact {
+  left: var(--perch-x);
+  top: var(--perch-y);
+}
+.habitat-contact i:first-child { left: 32px; top: 0; }
+.habitat-contact i:last-child { left: 0; top: 32px; }
+.jacket .habitat-perch {
+  left: var(--perch-x);
+  top: var(--perch-y);
+  width: 27%;
+  z-index: 1;
+  transform: translate(-50%, -82%) rotate(-8deg);
+}
+.habitat-figure[hidden] { display: none; }

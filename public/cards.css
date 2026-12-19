@@ -1,0 +1,32 @@
+#about-us{padding-block:clamp(32px,5svh,68px) clamp(50px,6vw,90px);background:radial-gradient(ellipse at 50% 39%,#060719 0,#03040d 35%,#010107 68%,#010105 100%);border-top:1px solid #d8dbff0e;overflow:hidden}
+#letter-heading{text-align:center;font-size:clamp(2.35rem,4.45vw,5.6rem)}
+.portraits{width:min(86%,1180px);display:flex;align-items:center;justify-content:center;margin:clamp(24px,4.3svh,50px) auto clamp(38px,5.5svh,65px);gap:clamp(60px,6vw,90px)}
+.titanium{width:min(clamp(270px,26vw,350px),36svh);aspect-ratio:490/762;container-type:inline-size;perspective:1350px;position:relative;touch-action:pan-y pinch-zoom}
+.titanium>img{object-fit:cover;width:100%;height:100%}
+.titanium:before{content:"";position:absolute;inset:14% 2% 3%;border-radius:45%;box-shadow:0 0 80px #3634ad0d}
+.collector{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform;--glint:-120%;--incidence:10deg;--rim:.12;--side:0%;user-select:none}
+.collector>*{display:block;position:absolute;pointer-events:none}
+.collector svg,.glass,.alloy-back{width:100%;height:100%;inset:0}
+.alloy-back{transform:translateZ(-1.2cqw);clip-path:var(--hull);background:linear-gradient(116deg,#525365,#2a2833,#6d6c86)}
+.facet{height:2.73cqw;transform-origin:0 0;background:linear-gradient(#f4f4fc,#62597b 10%,#282638 21%,#464456 55%,#101018 72%,#c9c8e9 91%,#171820)}
+.portrait{transform:translateZ(0);overflow:hidden}
+.glass{clip-path:var(--hull);transform:translateZ(.55cqw);overflow:hidden;background:linear-gradient(123deg,#bddeff0d,transparent 30%,transparent 84%,#a3a1ff0d)}
+.glass:before,.glass:after{position:absolute;content:"";pointer-events:none}
+.glass:before{inset:-15% -20%;opacity:var(--rim);background:radial-gradient(ellipse at var(--side) 25%,#d8f9ff77,#969afa27 29%,transparent 56%)}
+.glass:after{top:-38%;height:174%;width:74%;left:var(--glint);transform:translateX(-50%) rotate(var(--incidence));background:radial-gradient(ellipse at 40% 42%,#eed7ff28,transparent 58%),linear-gradient(90deg,transparent,#6232ed0f 18%,#874aff30 38%,#a4bfff24 68%,#b8fcff0b 81%,transparent);mask-image:radial-gradient(ellipse 70% 16% at center 42%,#0004,#000b 80%,black);opacity:.83}
+.bezel{transform:translateZ(1.5cqw);overflow:visible}
+.collector figcaption,.engraved{font:550 8.00cqw/1.16 var(--sans);letter-spacing:-.025em;top:85.1%;left:9.7%;color:#e9e8e6;white-space:nowrap;transform:translateZ(1.69cqw);text-shadow:0 .3cqw .26cqw #000a,0 -.16cqw .1cqw #fff5}
+.titanium[data-number="02"] figcaption{font-size:7.8cqw;letter-spacing:-.021em}
+.collector small{display:block;margin-top:2.23cqw;font-size:max(.69rem,3.8cqw);line-height:1;letter-spacing:.41em;text-transform:uppercase;font-weight:500}
+.engraved{top:1.45%;left:9.5%;font-size:5.93cqw;letter-spacing:.09em;font-weight:600}
+.letter{margin:auto;width:min(85%,710px);position:relative}
+.letter:before{content:"";display:block;margin:0 auto 32px;width:90px;height:1px;background:linear-gradient(90deg,transparent,#cdccf2,transparent)}
+.collective-letter p{max-width:none;margin-inline:auto;font-size:clamp(1rem,1.16vw,1.22rem);text-wrap:pretty;line-height:1.9;color:#d0d0db}
+.collective-letter .collective-signature{margin:30px 0 0;font-size:clamp(2.25rem,3.4vw,3.6rem);color:#dfdffe}
+@media(max-width:700px){
+ .portraits{flex-direction:column;gap:32px}
+ .titanium{width:min(68vw,285px);perspective:1140px}
+ .collective-letter p{line-height:1.8}
+}
+@media(max-height:620px) and (min-width:701px){.titanium{width:min(32vw,clamp(212px,36svh,260px))}}
+@media(prefers-reduced-motion:reduce){.collector{will-change:auto}}
